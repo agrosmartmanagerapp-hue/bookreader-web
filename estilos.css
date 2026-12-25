@@ -1,0 +1,75 @@
+:root{--fondo:#1a0f09;--panel:#2a1a12;--tarjeta:#362218;--linea:#5a3d29;--oro:#e2ae70;--oro2:#f6cd8f;--texto:#f5e6d3;--suave:#bfa68d;--papel:#f7efe2;--tinta:#2b1b10}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--fondo);color:var(--texto);font:18px/1.65 "Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3,.marca{font-family:Georgia,"Noto Serif",serif;line-height:1.18}
+a{color:var(--oro);text-decoration:none}
+.ancho{max-width:1160px;margin:0 auto;padding:0 32px}
+header{position:absolute;left:0;right:0;top:0;z-index:3}
+header .ancho{display:flex;align-items:center;gap:32px;height:92px}
+.marca{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:700;color:var(--texto);margin-right:auto}
+.marca img{width:46px;height:46px;border-radius:12px}
+nav a{color:var(--texto);margin-left:28px;font-size:16px}
+.boton{display:inline-block;background:linear-gradient(180deg,var(--oro2),#c99256);color:var(--tinta);font-weight:700;padding:15px 30px;border-radius:14px}
+.boton.borde{background:none;border:1.5px solid var(--oro);color:var(--oro)}
+.etiqueta{display:inline-block;letter-spacing:3px;text-transform:uppercase;font-size:13px;color:var(--oro);margin-bottom:14px}
+.portada{background:linear-gradient(90deg,rgba(20,11,6,.93) 25%,rgba(20,11,6,.55) 65%,rgba(20,11,6,.35)),url(img/biblioteca.jpg) center/cover;padding:160px 0 100px;border-bottom:1px solid var(--linea)}
+.dos{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;align-items:center}
+.portada h1{font-size:62px;margin-bottom:22px}
+.portada h1 em{font-style:normal;color:var(--oro)}
+.portada p{font-size:21px;color:#e6d2bb;max-width:560px;margin-bottom:34px}
+.botones{display:flex;gap:16px;flex-wrap:wrap}
+.telefono{width:318px;margin:0 auto;border:10px solid #0c0705;border-radius:46px;overflow:hidden;background:var(--fondo);box-shadow:0 40px 90px rgba(0,0,0,.65)}
+.pantalla{height:640px;display:flex;flex-direction:column}
+.tcab{height:170px;background:linear-gradient(transparent,var(--fondo)),url(img/biblioteca.jpg) 85% center/cover;display:flex;align-items:flex-end;justify-content:center;font:700 34px Georgia,serif}
+.buscar{margin:14px 18px;border:1px solid var(--linea);border-radius:30px;padding:9px 18px;font-size:13px;color:var(--suave);background:var(--panel)}
+.estante{flex:1;margin:0 14px 14px;border-radius:14px;background:url(img/madera.jpg) center/cover;padding:14px}
+.fila{display:flex;gap:14px;align-items:flex-end;height:128px;border-bottom:8px solid #a9743f;padding:0 6px}
+.libro{width:66px;height:100px;border-radius:3px 6px 6px 3px;box-shadow:4px 3px 10px rgba(0,0,0,.5);padding:8px 6px;font:700 10px/1.25 Georgia,serif;text-align:center;display:flex;align-items:center;justify-content:center}
+section{padding:96px 0}
+.centro{text-align:center;max-width:720px;margin:0 auto 54px}
+h2{font-size:40px;margin-bottom:14px}
+.centro p,.suave{color:var(--suave)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tarjeta{background:linear-gradient(160deg,var(--tarjeta),var(--panel));border:1px solid var(--linea);border-radius:22px;padding:30px}
+.tarjeta h3{font-size:23px;margin:18px 0 10px}
+.tarjeta p{color:var(--suave);font-size:16px}
+.demo{height:190px;border-radius:14px;background:#140b06;padding:18px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.hoja{background:var(--papel);color:var(--tinta);border-radius:10px;padding:10px 14px;font:14px/1.45 Georgia,serif}
+.hoja b{font:700 10px "Segoe UI",sans-serif;letter-spacing:2px;color:#9a6a35;display:block}
+.ondas{display:flex;align-items:center;justify-content:center;gap:5px;height:70px}
+.ondas i{width:6px;border-radius:4px;background:var(--oro)}
+.play{width:46px;height:46px;border-radius:50%;background:var(--oro);color:var(--tinta);display:flex;align-items:center;justify-content:center;margin:0 auto;font-size:18px}
+.voz{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--linea);border-radius:12px;padding:8px 14px;font-size:14px}
+.voz span{color:var(--oro)}
+.banda{background:var(--papel);color:var(--tinta)}
+.banda .suave{color:#6d5440}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:center}
+.num{width:56px;height:56px;border-radius:50%;background:var(--tinta);color:var(--oro2);font:700 24px Georgia,serif;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lista div{border-left:3px solid var(--oro);padding:4px 0 4px 18px}
+.lista b{font-family:Georgia,serif;font-size:19px;display:block}
+.lista span{color:var(--suave);font-size:16px}
+.cierre{text-align:center;background:linear-gradient(rgba(20,11,6,.82),rgba(20,11,6,.9)),url(img/biblioteca.jpg) center/cover}
+footer{border-top:1px solid var(--linea);padding:34px 0;font-size:15px;color:var(--suave)}
+footer .ancho{display:flex;gap:28px;flex-wrap:wrap}
+footer .ancho span{margin-right:auto}
+.cintillo{background:linear-gradient(rgba(20,11,6,.78),rgba(20,11,6,.96)),url(img/biblioteca.jpg) center/cover;padding:160px 0 56px;border-bottom:1px solid var(--linea)}
+.cintillo h1{font-size:46px}
+.documento{display:grid;grid-template-columns:270px 1fr;gap:48px;padding-top:48px;padding-bottom:80px;align-items:start}
+.indice{background:var(--panel);border:1px solid var(--linea);border-radius:18px;padding:22px;font-size:15px}
+.indice a{display:block;color:var(--texto);padding:7px 0;border-bottom:1px solid rgba(90,61,41,.5)}
+.texto{background:var(--papel);color:var(--tinta);border-radius:22px;padding:46px 54px;font-size:17px}
+.texto h2{font-size:27px;margin:36px 0 12px;padding-bottom:8px;border-bottom:2px solid #e3d2b8}
+.texto h2:first-of-type{margin-top:8px}
+.texto h3{font-size:20px;margin:22px 0 8px}
+.texto p{margin:10px 0}
+.texto ul,.texto ol{margin:10px 0 10px 24px}
+.texto li{margin:5px 0}
+.texto a{color:#8a5a22;text-decoration:underline}
+.texto table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15.5px}
+.texto th,.texto td{border:1px solid #dcc8a8;padding:9px 13px;text-align:left}
+.texto th{background:#ecdcc0}
+@media(max-width:900px){.dos,.tres,.pasos,.lista,.documento{grid-template-columns:minmax(0,1fr)}.ancho{padding:0 18px}
+header .ancho{flex-wrap:wrap;height:auto;padding-top:16px;gap:8px}.marca{width:100%}nav a{margin:0 18px 0 0}
+.portada h1{font-size:40px}.cintillo h1{font-size:32px}h2{font-size:32px}section{padding:64px 0}
+.texto{padding:28px 20px;overflow-wrap:anywhere}.texto table{font-size:14px}.texto th,.texto td{padding:7px 8px}}
